@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Collares Elegantes</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f5f5f5;
+            color:#333;
+        }
+
+        header{
+            background:linear-gradient(90deg,#8e44ad,#c0392b);
+            color:white;
+            padding:30px;
+            text-align:center;
+        }
+
+        nav{
+            background:#222;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:gold;
+        }
+
+        .hero{
+            height:400px;
+            background:url('https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?q=80&w=1200')
+            center/cover no-repeat;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-shadow:2px 2px 5px black;
+            font-size:40px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        .titulo{
+            text-align:center;
+            margin-bottom:40px;
+            font-size:35px;
+            color:#8e44ad;
+        }
+
+        .productos{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0 5px 15px rgba(0,0,0,0.2);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-10px);
+        }
+
+        .card img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card-content h3{
+            margin-bottom:10px;
+            color:#c0392b;
+        }
+
+        .precio{
+            font-size:22px;
+            color:green;
+            margin:10px 0;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:10px 20px;
+            background:#8e44ad;
+            color:white;
+            text-decoration:none;
+            border-radius:10px;
+            margin-top:10px;
+        }
+
+        .btn:hover{
+            background:#6c3483;
+        }
+
+        .info{
+            background:white;
+            padding:50px;
+            margin-top:50px;
+            border-radius:15px;
+            line-height:1.8;
+        }
+
+        footer{
+            margin-top:50px;
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        .contacto{
+            margin-top:30px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:12px;
+            margin:10px 0;
+            border-radius:10px;
+            border:1px solid #ccc;
+        }
+
+        button{
+            padding:12px 25px;
+            background:#c0392b;
+            color:white;
+            border:none;
+            border-radius:10px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#922b21;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tienda de Collares Elegantes</h1>
+    <p>Los mejores accesorios para tu estilo</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Productos</a>
+    <a href="#">Ofertas</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section class="hero">
+    Collares de Lujo y Moda
+</section>
+
+<div class="container">
+
+    <h2 class="titulo">Nuestros Collares</h2>
+
+    <div class="productos">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?q=80&w=1200" alt="Collar Oro">
+            <div class="card-content">
+                <h3>Collar de Oro</h3>
+                <p>Diseño elegante con acabado brillante y detalles exclusivos.</p>
+                <div class="precio">$120</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?q=80&w=1200" alt="Collar Plata">
+            <div class="card-content">
+                <h3>Collar de Plata</h3>
+                <p>Perfecto para ocasiones especiales y eventos importantes.</p>
+                <div class="precio">$90</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?q=80&w=1200" alt="Collar Diamante">
+            <div class="card-content">
+                <h3>Collar Diamante</h3>
+                <p>Un accesorio premium para quienes buscan exclusividad.</p>
+                <div class="precio">$250</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?q=80&w=1200" alt="Collar Moderno">
+            <div class="card-content">
+                <h3>Collar Moderno</h3>
+                <p>Diseño juvenil y moderno para cualquier ocasión.</p>
+                <div class="precio">$75</div>
+                <a href="#" class="btn">Comprar</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="info">
+        <h2>Sobre Nuestra Tienda</h2>
+        <p>
+            Somos una empresa dedicada a la venta de collares elegantes y accesorios de lujo.
+            Nuestro objetivo es ofrecer productos de alta calidad con diseños modernos,
+            clásicos y exclusivos para cada cliente.
+        </p>
+
+        <p>
+            Contamos con una amplia colección de collares elaborados con materiales premium,
+            incluyendo oro, plata, acero inoxidable y piedras preciosas.
+            Cada pieza es cuidadosamente diseñada para brindar elegancia y estilo.
+        </p>
+
+        <p>
+            También ofrecemos promociones especiales, envíos rápidos y atención personalizada.
+            Nuestra misión es hacer que cada cliente encuentre el accesorio perfecto.
+        </p>
+
+        <div class="contacto">
+            <h2>Contáctanos</h2>
+
+            <form>
+                <input type="text" placeholder="Tu nombre">
+                <input type="email" placeholder="Tu correo">
+                <textarea rows="5" placeholder="Escribe tu mensaje"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Tienda de Collares Elegantes | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
